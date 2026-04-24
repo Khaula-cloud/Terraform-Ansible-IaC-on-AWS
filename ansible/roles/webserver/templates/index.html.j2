@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ app_name }}</title></head>
+<body>
+  <h1>{{ app_name }}</h1>
+  <p>Deployed with Terraform + Ansible</p>
+  <p>Environment: {{ environment | default('dev') }}</p>
+</body>
+</html>
